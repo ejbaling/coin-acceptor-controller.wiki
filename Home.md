@@ -1,7 +1,7 @@
 Welcome to the coin-acceptor-controller wiki!
 
 ## HX-616 Setup
-Pins definitions
+### Connections
 1. Unused pin (Brown)
 2. DC12V (Red)
 3. COIN (White)
